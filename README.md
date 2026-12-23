@@ -4,9 +4,9 @@ A small, personal site: an online studio where Brandon shares what he's building
 
 Live site: https://localastronaut.github.io/studio/
 
-<img src="docs/home.png" width="700" alt="The Studio home page">
+<img src="docs/demo.gif" width="700" alt="Scrolling through the Studio home page">
 
-## Structure
+## What's in here
 
 - `index.html` — Home / intro
 - `how-i-code.html` — The main guide: tools, software, AI, organization, sharing
@@ -20,7 +20,7 @@ Live site: https://localastronaut.github.io/studio/
 
 Fonts (Spectral + Inter) load from Google Fonts; there is no build step.
 
-## Local development
+## Run it
 
 Serve the folder locally:
 
@@ -30,3 +30,7 @@ Serve the folder locally:
 
 - The live site is self-contained: three HTML pages + `assets/css/workshop.css` + Google Fonts. No jQuery, Bootstrap, or build tooling.
 - Everything from the previous portfolio template lives under `archive/` and is not linked from the live site.
+
+## License
+
+© 2026 Brandon Nelson. All rights reserved.
