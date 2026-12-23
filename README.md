@@ -33,4 +33,6 @@ Serve the folder locally:
 
 ## License
 
-© 2026 Brandon Nelson. All rights reserved.
+[MIT](LICENSE). © 2026 Brandon Nelson. Download it, change it, ship your own version.
+
+That covers the code and design. The writing and photos are mine.
